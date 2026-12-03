@@ -1185,7 +1185,7 @@ MELHOR: TLB hit → endereço real → cache hit → dado</div></div><div class=
 const $=id=>document.getElementById(id);
 const tg=$("tg");
 tg.addEventListener("click",()=>{const on=tg.getAttribute("aria-pressed")!=="true";tg.setAttribute("aria-pressed",on);document.body.classList.toggle("so",on);tg.textContent=on?"Mostrando só peso 3 e 4 (clique para ver tudo)":"Mostrar só o que tem peso 3 ou 4";});
-const G=[["A/D, D/A","conversão analógico-digital e digital-analógico."],["ASAP","As Soon As Possible, o mais cedo possível (critério de escalonamento)."],["BMT","Blocked Multithreading: troca de thread só em eventos de alta latência."],["BW","Bandwidth, largura de banda."],["CISC","Complex Instruction Set Computer: instruções complexas."],["CMP","Chip Multiprocessor: vários núcleos num chip (multicore)."],["CPI","Cycles Per Instruction: ciclos por instrução."],["CUDA","Compute Unified Device Architecture: programação de GPUs da NVIDIA."],["DMA","Direct Memory Access: acesso direto à memória, sem passar pelo processador."],["DRAM","Dynamic RAM: memória principal; precisa de refresh."],["DSP","Digital Signal Processor: processador de sinais digitais."],["EEPROM","Electrically Erasable Programmable ROM."],["EPIC","Explicitly Parallel Instruction Computing: o estilo VLIW da IA-64."],["EPROM","Erasable Programmable ROM (apagada com ultravioleta)."],["FFT","Fast Fourier Transform: transformada rápida de Fourier."],["FIFO","First-In First-Out: o primeiro a entrar é o primeiro a sair."],["FIR","Finite Impulse Response: filtro de resposta ao impulso finita."],["GPGPU","General-Purpose computing on GPU."],["GPP","General-Purpose Processor: processador de uso geral."],["GPU","Graphics Processing Unit: unidade de processamento gráfico."],["ILP","Instruction-Level Parallelism: paralelismo no nível de instruções."],["IMT","Interleaved Multithreading: troca de thread a cada ciclo."],["IPC","Instructions Per Cycle: instruções por ciclo."],["ISA","Instruction Set Architecture: conjunto de instruções."],["LRU","Least Recently Used: substitui o menos recentemente usado."],["MAC","Multiply-ACcumulate: multiplica e acumula."],["MMU","Memory Management Unit: unidade de gerenciamento de memória."],["NOP","No Operation: operação que não faz nada."],["PC","Program Counter: contador de programa."],["PSE","Page Size Extension: páginas de 4 MB na Intel."],["PWM","Pulse Width Modulation: modulação por largura de pulso."],["RAW","Read After Write: dependência verdadeira."],["ROB","Reorder Buffer: buffer de reordenamento."],["SIMD","Single Instruction, Multiple Data."],["SIMT","Single Instruction, Multiple Threads (GPUs)."],["SM","Streaming Multiprocessor (GPU)."],["SMT","Simultaneous Multithreading."],["SP","Streaming Processor (GPU)."],["SRAM","Static RAM: memória das caches."],["TLB","Translation Look-Aside Buffer: cache da tabela de páginas."],["TLP","Thread-Level Parallelism: paralelismo no nível de threads."],["UF","Unidade funcional: somador, multiplicador, load/store etc."],["VLIW","Very Long Instruction Word."],["WAR","Write After Read: antidependência."],["WAW","Write After Write: dependência de saída."]];
+const G=[["A/D, D/A", "conversão analógico-digital e digital-analógico."], ["ADD, SUB, MUL", "instruções de soma, subtração e multiplicação."], ["ALU", "Arithmetic Logic Unit: o mesmo que ULA."], ["ASAP", "As Soon As Possible, o mais cedo possível (critério de escalonamento)."], ["BMT", "Blocked Multithreading: troca de thread só em eventos de alta latência."], ["BR", "instrução de desvio (branch)."], ["BW", "Bandwidth, largura de banda."], ["CISC", "Complex Instruction Set Computer: instruções complexas."], ["CMP", "Chip Multiprocessor: vários núcleos num chip (multicore)."], ["CPI", "Cycles Per Instruction: ciclos por instrução."], ["CPU", "Central Processing Unit: o processador."], ["CR3, CR4", "registradores de controle da Intel: CR3 guarda o endereço da tabela (diretório) de páginas do processo; CR4 tem o bit que liga o PSE."], ["CUDA", "Compute Unified Device Architecture: programação de GPUs da NVIDIA."], ["DAG", "Directed Acyclic Graph: grafo de dependências entre instruções (setas do produtor para o consumidor, sem ciclos)."], ["DMA", "Direct Memory Access: acesso direto à memória, sem passar pelo processador."], ["DRAM", "Dynamic RAM: memória principal; precisa de refresh."], ["DSP", "Digital Signal Processor: processador de sinais digitais."], ["EEPROM", "Electrically Erasable Programmable ROM."], ["EPIC", "Explicitly Parallel Instruction Computing: o estilo VLIW da IA-64."], ["EPROM", "Erasable Programmable ROM (apagada com ultravioleta)."], ["ERE", "Ensino Remoto Emergencial: as provas de 2020/2021 feitas no Moodle durante a pandemia."], ["FFT", "Fast Fourier Transform: transformada rápida de Fourier."], ["FFT, FIR", "Fast Fourier Transform e Finite Impulse Response: algoritmos típicos de DSP, cheios de multiplica-acumula."], ["FIFO", "First-In First-Out: o primeiro a entrar é o primeiro a sair."], ["FIR", "Finite Impulse Response: filtro de resposta ao impulso finita."], ["GCC", "compilador C do projeto GNU, também usado como benchmark."], ["GHz, MHz", "gigahertz (10⁹ ciclos por segundo) e megahertz (10⁶). 1 GHz ⇒ ciclo de 1 ns; 2 GHz ⇒ 0,5 ns."], ["GPGPU", "General-Purpose computing on GPU."], ["GPP", "General-Purpose Processor: processador de uso geral."], ["GPU", "Graphics Processing Unit: unidade de processamento gráfico."], ["HIT, MISS", "acerto e falha: o item procurado estava (hit) ou não estava (miss) na cache, TLB ou tabela."], ["HT", "Hyper-Threading: nome da Intel para SMT."], ["HW", "hardware: o circuito físico."], ["IA-64", "a ISA do Itanium (Intel e HP), no estilo VLIW (EPIC)."], ["IF, ID, EX, MEM, WB", "estágios do pipeline MIPS: busca da instrução, decodificação, execução, acesso à memória e escrita no registrador."], ["ILP", "Instruction-Level Parallelism: paralelismo no nível de instruções."], ["IMT", "Interleaved Multithreading: troca de thread a cada ciclo."], ["IPC", "Instructions Per Cycle: instruções por ciclo."], ["IPG, ROT, EXP, REN, REG, EXE", "estágios do Itanium: ponteiro de instrução, leitura das instruções, despacho, renomeação, leitura de operandos e execução."], ["ISA", "Instruction Set Architecture: conjunto de instruções."], ["KB, MB, GB", "kilobyte (2¹⁰ = 1024 bytes), megabyte (2²⁰ bytes) e gigabyte (2³⁰ bytes). Ex.: 2 GB = 2³¹ bytes ⇒ endereço de 31 bits."], ["LRU", "Least Recently Used: substitui o menos recentemente usado."], ["LW", "load word: instrução MIPS que lê uma palavra da memória para um registrador."], ["MAC", "Multiply-ACcumulate: multiplica e acumula."], ["MMTT", "Memory Management Translation Table: nome da tabela de páginas no enunciado de 2019 (uma entrada por página virtual)."], ["MMU", "Memory Management Unit: unidade de gerenciamento de memória."], ["MT", "multithreaded: em \"MT issue\", a emissão que escolhe entre várias threads."], ["NOP", "No Operation: operação que não faz nada."], ["ns", "nanossegundo, 10⁻⁹ s."], ["OF, OS", "estágios do pipeline do Pentium: busca de operandos (operand fetch) e armazenamento do resultado (operand store)."], ["PC", "Program Counter: contador de programa."], ["PCI, USB", "barramentos de entrada e saída: PCI para placas dentro do PC, USB para periféricos externos."], ["PIC", "família de microcontroladores da Microchip."], ["PS", "Page Size: bit 7 da entrada do diretório de páginas da Intel; ligado, a entrada aponta para uma página de 4 MB."], ["PSE", "Page Size Extension: páginas de 4 MB na Intel."], ["PWM", "Pulse Width Modulation: modulação por largura de pulso."], ["RAM, ROM", "Random Access Memory (memória de leitura e escrita, perde o conteúdo sem energia) e Read-Only Memory (só leitura, não volátil)."], ["RAW", "Read After Write: dependência verdadeira."], ["RAW, WAR, WAW", "dependências: Read After Write (verdadeira: lê o que a anterior escreve); Write After Read (antidependência) e Write After Write (de saída), ambas falsas."], ["ROB", "Reorder Buffer: buffer de reordenamento."], ["SFU", "Special Function Unit: unidade da GPU para seno, raiz, exponencial etc."], ["SIMD", "Single Instruction, Multiple Data."], ["SIMT", "Single Instruction, Multiple Threads (GPUs)."], ["SM", "Streaming Multiprocessor (GPU)."], ["SMT", "Simultaneous Multithreading."], ["SP", "Streaming Processor (GPU)."], ["SPEC, SPEC92", "conjunto padrão de benchmarks (Standard Performance Evaluation Corporation); SPEC92 é a versão de 1992."], ["SRAM", "Static RAM: memória das caches."], ["SW", "no código MIPS, store word (grava um registrador na memória); em \"HW/SW\", software."], ["TLB", "Translation Look-Aside Buffer: cache da tabela de páginas."], ["TLP", "Thread-Level Parallelism: paralelismo no nível de threads."], ["UF", "Unidade funcional: somador, multiplicador, load/store etc."], ["VLIW", "Very Long Instruction Word."], ["WAR", "Write After Read: antidependência."], ["WAW", "Write After Write: dependência de saída."]];
 $("gl").innerHTML=G.map(g=>"<p><b>"+g[0]+"</b>: "+g[1]+"</p>").join("");
 const D=[
 ["bit","bit","Menor unidade de informação: 0 ou 1.",["bits?"]],
@@ -1231,30 +1231,106 @@ const D=[
 ["tempo-compilacao","em tempo de compilação","Decidido antes de rodar, pelo compilador (estático).",["tempo de compilação"]],
 ["tempo-execucao","em tempo de execução","Decidido durante a execução, pelo hardware (dinâmico).",["tempo de execução"]],
 ["ponteiro","ponteiro","Variável ou registrador que guarda um endereço.",["ponteiros?"]]
+,["tag", "tag", "Parte alta do endereço guardada junto do bloco na cache; comparada para saber se o bloco é o procurado.", ["tags?"]],
+["offset", "offset (deslocamento)", "Bits baixos do endereço: a posição dentro do bloco (cache) ou da página (memória virtual). Passa direto na tradução.", ["offset", "deslocamento"]],
+["indice", "índice", "Bits do endereço que escolhem o conjunto (ou a linha) da cache.", ["índices?"]],
+["conjunto", "conjunto", "Grupo de linhas da cache onde um bloco pode ficar; numa cache N-way, cada conjunto tem N blocos (um por via).", ["conjuntos?"]],
+["via", "via (way)", "Uma das N posições de um conjunto; cache 2-way = 2 vias.", ["vias?", "[0-9]+-way"]],
+["bloco", "bloco (linha)", "Unidade trazida da memória para a cache de uma vez, com uma ou várias palavras.", ["blocos?"]],
+["assoc", "conjunto-associativa", "Cache em que cada bloco pode ficar em qualquer via do seu conjunto. Totalmente associativa: um só conjunto.", ["conjunto[- ]associativas?", "associatividade"]],
+["direto", "mapeamento direto", "Cache em que cada bloco tem um único lugar possível (1 via).", ["mapeamento direto", "one-way"]],
+["wb", "write-back", "Política de escrita: a escrita fica na cache e só vai para a memória quando o bloco sujo (dirty) é substituído.", ["write-back"]],
+["wt", "write-through", "Política de escrita: toda escrita vai também para a memória (costuma usar write buffer).", ["write-through"]],
+["wa", "write-allocate", "Num miss de escrita, o bloco é trazido para a cache antes de escrever. Sem ele (no-write-allocate), a escrita vai direto à memória.", ["write-allocate"]],
+["wbuf", "write buffer", "Fila entre a cache e a memória que guarda escritas para o processador não esperar; se satura, o processador para.", ["write[- ]buffers?"]],
+["dirty", "bit dirty (sujo)", "Bit que indica que o bloco foi modificado na cache; no write-back, bloco sujo substituído precisa ser gravado na memória.", ["dirty"]],
+["valid", "bit de validade", "Indica se a linha da cache (ou a entrada da tabela) contém algo válido.", ["bits? de validade", "validade"]],
+["hitw", "hit / miss", "Acerto (o dado estava lá) ou falha (não estava, e é preciso buscar no nível de baixo).", ["hits?", "miss(?:es)?"]],
+["missrate", "miss rate", "Taxa de falhas: misses ÷ acessos.", ["miss rate", "taxa de misses"]],
+["pen", "penalidade (miss penalty)", "Ciclos extras pagos em cada miss para buscar o dado no nível de baixo.", ["penalidades?", "miss penalty"]],
+["loct", "localidade temporal", "Um dado usado agora tende a ser usado de novo em breve. Explorada guardando dados recentes (cache maior, mais vias).", ["localidade temporal"]],
+["loce", "localidade espacial", "Se um endereço foi usado, seus vizinhos tendem a ser usados. Explorada com blocos de várias palavras.", ["localidade espacial"]],
+["loc", "localidade", "Tendência dos programas de reusar dados (temporal) e de usar vizinhos (espacial). É o que faz caches funcionarem.", ["localidade"]],
+["3c", "misses compulsórios, de capacidade e de conflito", "Compulsório: primeiro acesso ao bloco. Capacidade: a cache não comporta o conjunto de trabalho. Conflito: blocos disputando o mesmo conjunto.", ["compulsórios?", "misses? de conflito", "misses? de capacidade", "conflict miss", "compulsory miss"]],
+["subst", "substituição (FIFO/LRU)", "Quando o conjunto está cheio, escolhe-se um bloco para sair: FIFO = o mais antigo a entrar; LRU = o usado há mais tempo.", ["substituições?"]],
+["memvirt", "memória virtual", "Cada processo vê um espaço de endereços próprio e grande; o SO e a MMU mapeiam páginas virtuais em molduras reais, com o disco como reserva.", ["memória virtual"]],
+["pagina", "página", "Bloco de tamanho fixo da memória virtual (ex.: 4 KB).", ["páginas?"]],
+["moldura", "moldura (página real)", "Espaço do tamanho de uma página na memória principal.", ["molduras?", "páginas? reais?"]],
+["tabpag", "tabela de páginas", "Tabela na memória principal, uma entrada por página virtual, com a página real e bits de controle.", ["tabelas? de páginas", "page tables?"]],
+["pf", "page fault", "Falta de página: a página acessada não está na memória principal; o SO a traz do disco (milhões de ciclos).", ["page faults?", "falta de página", "faltas de página"]],
+["pagin", "paginação", "Divisão da memória virtual em páginas de tamanho fixo; transparente ao programador; fragmentação interna.", ["paginação"]],
+["segm", "segmentação", "Divisão da memória em segmentos de tamanho variável (código, dados, pilha); visível ao programador; fragmentação externa.", ["segmentação", "segmentos?"]],
+["frag", "fragmentação", "Espaço desperdiçado: interna (sobra dentro da última página) ou externa (buracos entre segmentos).", ["fragmentação"]],
+["pagdir", "Page Directory", "Primeiro nível da tabela de páginas da Intel: aponta para as tabelas de páginas (ou para páginas de 4 MB com PSE).", ["page[- ]directory", "diretório de páginas"]],
+["superesc", "superescalar", "Processador que busca, despacha e executa várias instruções por ciclo, achando o paralelismo em hardware.", ["superescalar(?:es)?"]],
+["ooo", "fora de ordem (out-of-order)", "Execução em que uma instrução pronta pode passar à frente de uma anterior que espera dados.", ["fora de ordem", "out-of-order"]],
+["ino", "em ordem (in-order)", "As instruções são despachadas na ordem do programa: se uma espera, as seguintes também esperam.", ["em ordem", "in-order"]],
+["issue", "issue (N-issue)", "Quantas instruções o processador pode despachar por ciclo: 4-issue = até 4.", ["[0-9]+-issue", "issue"]],
+["despacho", "despacho", "Envio de uma instrução decodificada para uma unidade funcional.", ["despachos?"]],
+["decod", "decodificação", "Etapa que interpreta a instrução (operação e registradores).", ["decodificação"]],
+["renom", "renomeação de registradores", "Trocar o registrador de destino por um físico livre para eliminar dependências falsas (WAR e WAW).", ["renomeaç(?:ão|ões)", "renomead[oa]s?"]],
+["depv", "dependência verdadeira", "RAW: a instrução precisa do resultado de uma anterior. Não se elimina.", ["dependências? verdadeiras?"]],
+["depf", "dependência falsa", "WAR ou WAW: conflito só de nome de registrador; some com renomeação.", ["dependências? falsas?", "falsas dependências", "antidependências?", "dependências? de saída"]],
+["dep", "dependência", "Relação entre instruções que obriga uma ordem: RAW (verdadeira), WAR e WAW (falsas).", ["dependências?"]],
+["crit", "caminho crítico", "A cadeia mais longa de dependências; nenhum número de unidades faz o programa terminar antes dela.", ["caminho crítico"]],
+["escal", "escalonamento", "Decidir em que ciclo e em que unidade cada instrução executa.", ["escalonamento"]],
+["janela", "janela de instruções", "Conjunto de instruções já buscadas e decodificadas onde o hardware procura as que podem executar.", ["janelas? de instruç(?:ão|ões)"]],
+["termin", "terminação (commit/retire)", "Etapa em que o resultado vira oficial, na ordem do programa (via ROB).", ["terminação", "commit", "retire"]],
+["predic", "predição de desvio", "Chutar o resultado de um desvio para continuar buscando instruções sem esperar; se errar, descarta o que entrou.", ["prediç(?:ão|ões) de desvios?", "preditor(?:es)? de desvios?"]],
+["predicacao", "predicação (if-conversion)", "Trocar um desvio por instruções condicionadas a um predicado, eliminando o desvio.", ["predicação", "if-conversion"]],
+["trace", "trace scheduling (escalonamento acíclico)", "O compilador escolhe o caminho mais provável através de vários blocos básicos e o escalona como um só, com código de compensação.", ["trace scheduling", "escalonamento acíclico"]],
+["swp", "software pipelining (escalonamento cíclico)", "O compilador sobrepõe iterações de um laço, como num pipeline, para encher as unidades do VLIW.", ["software pipelining", "escalonamento cíclico"]],
+["unroll", "desenrolar laço (loop unrolling)", "Replicar o corpo do laço várias vezes para ter mais instruções independentes e menos desvios.", ["desenrol(?:ar|amento)(?: de)? laços?", "loop unrolling"]],
+["bb", "bloco básico", "Trecho de código sem desvios no meio: entra pelo início, sai pelo fim.", ["blocos? básicos?"]],
+["mt", "multithreading", "Executar várias threads no mesmo processador, trocando ou misturando suas instruções (IMT, BMT, SMT).", ["multithreading"]],
+["multicore", "multicore", "Vários núcleos de processador no mesmo chip (CMP).", ["multicore", "multinúcleo"]],
+["warp", "warp", "Grupo de 32 threads da GPU que executam a mesma instrução ao mesmo tempo (SIMT).", ["warps?"]],
+["l1l2", "L1, L2, L3", "Níveis de cache: L1 menor e mais rápida, junto do núcleo; L2 e L3 maiores e mais lentas.", ["L1", "L2", "L3"]],
+["barr", "barramento", "Conjunto de fios compartilhado que liga processador, memória e periféricos.", ["barramentos?"]],
+["prefetch", "prefetch", "Buscar um dado antes de ele ser pedido, para esconder a latência.", ["prefetch"]],
+["mf", "memory bound", "Programa limitado pela memória: passa mais tempo esperando dados que calculando.", ["memory bound"]],
+["nc", "number crunching", "Aplicação dominada por cálculo numérico (matrizes, sinais).", ["number crunching"]],
+["dimin", "retornos decrescentes (diminishing gains)", "Cada recurso a mais rende menos que o anterior.", ["diminishing gains", "retornos? decrescentes"]],
+["streaming", "streaming", "Acesso que percorre os dados uma vez, sem reuso: sem localidade temporal.", ["streaming"]],
+["wset", "conjunto de trabalho", "Os dados que o programa usa num intervalo de tempo.", ["conjunto de trabalho", "working set"]],
+["mmu2", "tradução de endereço", "Converter o endereço virtual em real: a página virtual vira página real, o offset passa igual.", ["tradução"]]
 ].map(([id,t,d,p])=>({id,t,d,p}));
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const rd=()=>{const q=$("dq").value.trim().toLowerCase();$("dict").innerHTML=[...D].sort((a,b)=>a.t.localeCompare(b.t,"pt")).filter(e=>!q||(e.t+" "+e.d).toLowerCase().includes(q)).map(e=>`<dt id="t-${e.id}">${esc(e.t)}</dt><dd>${esc(e.d)}</dd>`).join("")||"<dd>Nenhum termo encontrado.</dd>";};
+const rd=()=>{const q=$("dq").value.trim().toLowerCase();$("dict").innerHTML=D.filter(e=>!e.g).sort((a,b)=>a.t.localeCompare(b.t,"pt")).filter(e=>!q||(e.t+" "+e.d).toLowerCase().includes(q)).map(e=>`<dt id="t-${e.id}">${esc(e.t)}</dt><dd>${esc(e.d)}</dd>`).join("")||"<dd>Nenhum termo encontrado.</dd>";};
 $("dq").addEventListener("input",rd);rd();
-const skip="svg,figcaption .zoom,script,style,code,.fm,h1,h2,h3,h4,a,button,.addr,.calc,th,summary,nav,.pill,.tk,#base,#glos,select,label,dt,.hook>b:first-child";
+
+const pat=[];
+D.forEach((e,i)=>{e.p.forEach(p=>pat.push({p:p,i:i,ci:["risc","ula","so","mips","l1l2"].indexOf(e.id)<0}));});
+G.forEach(g=>{const k=g[0].split(/,\s*/);const i=D.length;D.push({id:"g-"+k[0].replace(/\W+/g,""),t:g[0],d:g[1],p:[],g:1});k.forEach(s=>pat.push({p:s.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"s?",i:i,ci:false}));});
+pat.sort((a,b)=>b.p.length-a.p.length);
+const mk=fl=>new RegExp("(^|[^\\p{L}\\d])("+pat.filter(x=>fl?x.ci:!x.ci).map(x=>"("+x.p.replace(/\((?!\?)/g,"(?:")+")").join("|")+")(?![\\p{L}\\d])","gu"+(fl?"i":""));
+const RE=[mk(true),mk(false)],PI=[pat.filter(x=>x.ci),pat.filter(x=>!x.ci)];
+const skip="svg,figcaption .zoom,script,style,code,.fm,h1,h2,h3,h4,a,button,.addr,.calc,summary,nav,.pill,.tk,#base,#glos,select,label,dt,input,.hook>b:first-child";
 for(const ch of document.querySelectorAll(".chap:not(#base):not(#glos) .in")){
- D.forEach((e,i)=>{
-  const re=new RegExp("(^|[^\\p{L}\\d])((?:"+e.p.join("|")+"))(?![\\p{L}\\d])",e.id==="risc"||e.id==="ula"||e.id==="so"||e.id==="mips"?"u":"iu");
-  const w=document.createTreeWalker(ch,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest(skip)?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
-  let n;
-  while(n=w.nextNode()){
-   const m=re.exec(n.nodeValue);if(!m)continue;
-   const st=m.index+m[1].length,tx=m[2];const r=n.splitText(st);r.splitText(tx.length);
-   const sp=document.createElement("span");sp.className="tk";sp.tabIndex=0;sp.dataset.i=i;sp.textContent=tx;r.replaceWith(sp);break;
+ const seen=new Map();
+ const w=document.createTreeWalker(ch,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest(skip)?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+ const nodes=[];let n;while(n=w.nextNode())nodes.push(n);
+ for(let node of nodes){
+  const sc=node.parentElement.closest("details.trn,.qq,.sl,.pd,.blk,.chap");
+  let s=seen.get(sc);if(!s){s=new Set();seen.set(sc,s);}
+  for(;;){
+   let best=null;
+   for(let k=0;k<2;k++){RE[k].lastIndex=0;let m;while((m=RE[k].exec(node.nodeValue))){let gi=-1;for(let j=3;j<m.length;j++)if(m[j]!==undefined){gi=j-3;break;}const e=PI[k][gi].i;const st=m.index+m[1].length;if(!s.has(e)){if(!best||st<best.st)best={st:st,len:m[2].length,e:e};break;}RE[k].lastIndex=m.index+Math.max(1,m[0].length);}}
+   if(!best)break;
+   s.add(best.e);
+   const r=node.splitText(best.st);const rest=r.splitText(best.len);
+   const sp=document.createElement("span");sp.className="tk";sp.tabIndex=0;sp.dataset.i=best.e;sp.textContent=r.nodeValue;r.parentNode.replaceChild(sp,r);node=rest;
   }
- });
+ }
 }
 const tip=document.createElement("div");tip.id="tip";tip.setAttribute("role","tooltip");document.body.append(tip);
-const show=el=>{const e=D[el.dataset.i];tip.innerHTML="<b>"+esc(e.t)+".</b> "+esc(e.d)+" (dicionário no capítulo 0)";tip.style.display="block";const r=el.getBoundingClientRect(),tw=tip.offsetWidth,th=tip.offsetHeight;tip.style.left=Math.max(8,Math.min(r.left,innerWidth-tw-8))+"px";tip.style.top=(r.bottom+th+10<innerHeight?r.bottom+6:Math.max(8,r.top-th-6))+"px";};
+const show=el=>{const e=D[el.dataset.i];tip.innerHTML="<b>"+esc(e.t)+".</b> "+esc(e.d)+(e.g?" (glossário no fim)":" (dicionário no capítulo 0)");tip.style.display="block";const r=el.getBoundingClientRect(),tw=tip.offsetWidth,th=tip.offsetHeight;tip.style.left=Math.max(8,Math.min(r.left,innerWidth-tw-8))+"px";tip.style.top=(r.bottom+th+10<innerHeight?r.bottom+6:Math.max(8,r.top-th-6))+"px";};
 const hide=()=>{tip.style.display="none";};
 document.addEventListener("mouseover",e=>{const t=e.target.closest&&e.target.closest(".tk");if(t)show(t);});
 document.addEventListener("mouseout",e=>{if(e.target.closest&&e.target.closest(".tk"))hide();});
 document.addEventListener("focusin",e=>{if(e.target.classList&&e.target.classList.contains("tk"))show(e.target);});
 document.addEventListener("focusout",hide);
+document.addEventListener("click",e=>{const t=e.target.closest&&e.target.closest(".tk");if(t){show(t);e.stopPropagation();}else hide();});
 document.addEventListener("keydown",e=>{if(e.key==="Escape")hide();});
 addEventListener("scroll",hide,{passive:true});
 
