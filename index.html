@@ -216,11 +216,12 @@ details.trn>summary:focus-visible{outline:3px solid var(--acc);outline-offset:2p
  <a href="#mv">8 Memória virtual <span class="pill p4">4</span></a>
  <a href="#nota">Como o professor desconta nota</a>
  <a href="#bar" data-w="1">9 Barramentos <span class="pill p1">1</span></a>
+ <a href="#estilo">Revisão por estilo</a>
  <a href="#glos">Glossário</a>
 </div></nav>
 
 <main>
-<section class="chap" id="indice"><div class="in"><h2>Índice</h2><p class="src">Toque num capítulo ou subcapítulo para ir até ele. A etiqueta ao lado é a incidência em prova (4 = muito provável, 1 = nunca caiu; "base" = revisão).</p><ol class="toc"><li><a href="#base"><b>0. Revisão da área 1: o que você precisa para entender o resto</b></a> <span class="pill p1">base</span><ol><li><a href="#s0-1">0.1 O que o processador faz: instruções, registradores e memória</a> <span class="pill p1">base</span></li><li><a href="#s0-2">0.2 O clock: ciclo, frequência e período</a> <span class="pill p1">base</span></li><li><a href="#s0-3">0.3 Pipeline: a linha de montagem</a> <span class="pill p1">base</span></li><li><a href="#s0-4">0.4 Desempenho: as contas básicas</a> <span class="pill p1">base</span></li><li><a href="#s0-5">0.5 Números: potências de 2, logaritmo e unidades</a> <span class="pill p1">base</span></li><li><a href="#s0-6">0.6 Software por cima do hardware: processo, thread e sistema operacional</a> <span class="pill p1">base</span></li></ol></li><li><a href="#ss"><b>1. Processadores superescalares</b></a> <span class="pill p4">4</span><ol><li><a href="#s1-1">1.1 O que é um processador superescalar</a> <span class="pill p3" title="incidência 3">3</span></li><li><a href="#s1-2">1.2 Dependências e conflitos</a> <span class="pill p4" title="incidência 4">4</span></li><li><a href="#s1-3">1.3 Renomeação de registradores</a> <span class="pill p4" title="incidência 4">4</span></li><li><a href="#s1-4">1.4 Escalonar passo a passo: quantos ciclos?</a> <span class="pill p4" title="incidência 4">4</span></li><li><a href="#s1-5">1.5 Despacho, terminação e buffer de reordenamento</a> <span class="pill p2" title="incidência 2">2</span></li><li><a href="#s1-6">1.6 Janela de instruções e estações de reserva</a> <span class="pill p2" title="incidência 2">2</span></li><li><a href="#s1-7">1.7 Predição de desvios e execução especulativa</a> <span class="pill p2" title="incidência 2">2</span></li><li><a href="#s1-8">1.8 Limites do paralelismo, IPC e aliasing</a> <span class="pill p2" title="incidência 2">2</span></li></ol></li><li><a href="#vliw"><b>2. Arquiteturas VLIW</b></a> <span class="pill p3">3</span><ol><li><a href="#s2-1">2.1 A ideia e a diferença para o superescalar</a> <span class="pill p3" title="incidência 3">3</span></li><li><a href="#s2-2">2.2 Escalonamento feito pelo compilador</a> <span class="pill p3" title="incidência 3">3</span></li><li><a href="#s2-3">2.3 Desvios e predicação (if-conversion)</a> <span class="pill p3" title="incidência 3">3</span></li><li><a href="#s2-4">2.4 Escalonamento cíclico: laços</a> <span class="pill p3" title="incidência 3">3</span></li><li><a href="#s2-5">2.5 Itanium e EPIC</a> <span class="pill p2" title="incidência 2">2</span></li></ol></li><li><a href="#mc"><b>3. Microcontroladores</b></a> <span class="pill p1">1</span><ol><li><a href="#s3-1">3.1 O que é e por que existe</a> <span class="pill p1" title="incidência 1">1</span></li></ol></li><li><a href="#dsp"><b>4. DSPs e instruções SIMD</b></a> <span class="pill p4">4</span><ol><li><a href="#s4-1">4.1 O problema que explica tudo: o filtro FIR</a> <span class="pill p3" title="incidência 3">3</span></li><li><a href="#s4-2">4.2 As características de um DSP</a> <span class="pill p4" title="incidência 4">4</span></li><li><a href="#s4-3">4.3 SIMD: uma instrução, vários dados</a> <span class="pill p1" title="incidência 1">1</span></li></ol></li><li><a href="#smt"><b>5. Multithreading, SMT e multicore</b></a> <span class="pill p4">4</span><ol><li><a href="#s5-1">5.1 Threads no hardware: IMT, BMT e SMT</a> <span class="pill p3" title="incidência 3">3</span></li><li><a href="#s5-2">5.2 Multicore (CMP)</a> <span class="pill p2" title="incidência 2">2</span></li><li><a href="#s5-3">5.3 Quadro comparativo: superescalar × VLIW × SMT</a> <span class="pill p4" title="incidência 4">4</span></li></ol></li><li><a href="#gpu"><b>6. GPUs</b></a> <span class="pill p1">1</span><ol><li><a href="#s6-1">6.1 O que é uma GPU e por que é diferente</a> <span class="pill p1" title="incidência 1">1</span></li></ol></li><li><a href="#cache"><b>7. Memória cache</b></a> <span class="pill p4">4</span><ol><li><a href="#s7-1">7.1 Por que a cache existe: a hierarquia de memória</a> <span class="pill p3" title="incidência 3">3</span></li><li><a href="#s7-2">7.2 O princípio da localidade</a> <span class="pill p3" title="incidência 3">3</span></li><li><a href="#s7-3">7.3 Vocabulário</a> <span class="pill p3" title="incidência 3">3</span></li><li><a href="#s7-4">7.4 Os três tipos de mapeamento</a> <span class="pill p3" title="incidência 3">3</span></li><li><a href="#s7-5">7.5 Dividindo o endereço e calculando o tamanho da cache</a> <span class="pill p3" title="incidência 3">3</span></li><li><a href="#s7-6">7.6 Os tipos de miss (os três C)</a> <span class="pill p4" title="incidência 4">4</span></li><li><a href="#s7-7">7.7 Lendo os gráficos de miss rate</a> <span class="pill p4" title="incidência 4">4</span></li><li><a href="#s7-8">7.8 Para que servem blocos de várias palavras e caches associativas</a> <span class="pill p4" title="incidência 4">4</span></li><li><a href="#s7-9">7.9 Políticas de escrita</a> <span class="pill p2" title="incidência 2">2</span></li><li><a href="#s7-10">7.10 Substituição de blocos</a> <span class="pill p2" title="incidência 2">2</span></li><li><a href="#s7-11">7.11 Busca, níveis de cache, dados e instruções</a> <span class="pill p2" title="incidência 2">2</span></li><li><a href="#s7-12">7.12 Desempenho: tempo de acesso e CPI</a> <span class="pill p4" title="incidência 4">4</span></li><li><a href="#s7-13">7.13 Como melhorar o desempenho de um sistema com cache</a> <span class="pill p4" title="incidência 4">4</span></li></ol></li><li><a href="#mv"><b>8. Memória virtual</b></a> <span class="pill p4">4</span><ol><li><a href="#s8-1">8.1 O problema e a MMU</a> <span class="pill p3" title="incidência 3">3</span></li><li><a href="#s8-2">8.2 Segmentação</a> <span class="pill p1" title="incidência 1">1</span></li><li><a href="#s8-3">8.3 Paginação: as contas dos bits</a> <span class="pill p4" title="incidência 4">4</span></li><li><a href="#s8-4">8.4 A tabela de páginas</a> <span class="pill p4" title="incidência 4">4</span></li><li><a href="#s8-5">8.5 TLB e os passos da tradução</a> <span class="pill p4" title="incidência 4">4</span></li><li><a href="#s8-6">8.6 Combinações de TLB, tabela de páginas e cache</a> <span class="pill p4" title="incidência 4">4</span></li><li><a href="#s8-7">8.7 Tamanho da página, substituição e escrita</a> <span class="pill p2" title="incidência 2">2</span></li><li><a href="#s8-8">8.8 Memória virtual e cache juntas</a> <span class="pill p2" title="incidência 2">2</span></li><li><a href="#s8-9">8.9 Memória virtual na Intel</a> <span class="pill p1" title="incidência 1">1</span></li></ol></li><li><a href="#nota"><b>Como o professor desconta nota (e como responder)</b></a> </li><li><a href="#bar"><b>9. Barramentos</b></a> <span class="pill p1">1</span><ol><li><a href="#s9-1">9.1 Resumo</a> <span class="pill p1" title="incidência 1">1</span></li></ol></li><li><a href="#glos"><b>Glossário de siglas</b></a> </li></ol></div></section>
+<section class="chap" id="indice"><div class="in"><h2>Índice</h2><p class="src">Toque num capítulo ou subcapítulo para ir até ele. A etiqueta ao lado é a incidência em prova (4 = muito provável, 1 = nunca caiu; "base" = revisão).</p><ol class="toc"><li><a href="#base"><b>0. Revisão da área 1: o que você precisa para entender o resto</b></a> <span class="pill p1">base</span><ol><li><a href="#s0-1">0.1 O que o processador faz: instruções, registradores e memória</a> <span class="pill p1">base</span></li><li><a href="#s0-2">0.2 O clock: ciclo, frequência e período</a> <span class="pill p1">base</span></li><li><a href="#s0-3">0.3 Pipeline: a linha de montagem</a> <span class="pill p1">base</span></li><li><a href="#s0-4">0.4 Desempenho: as contas básicas</a> <span class="pill p1">base</span></li><li><a href="#s0-5">0.5 Números: potências de 2, logaritmo e unidades</a> <span class="pill p1">base</span></li><li><a href="#s0-6">0.6 Software por cima do hardware: processo, thread e sistema operacional</a> <span class="pill p1">base</span></li></ol></li><li><a href="#ss"><b>1. Processadores superescalares</b></a> <span class="pill p4">4</span><ol><li><a href="#s1-1">1.1 O que é um processador superescalar</a> <span class="pill p3" title="incidência 3">3</span></li><li><a href="#s1-2">1.2 Dependências e conflitos</a> <span class="pill p4" title="incidência 4">4</span></li><li><a href="#s1-3">1.3 Renomeação de registradores</a> <span class="pill p4" title="incidência 4">4</span></li><li><a href="#s1-4">1.4 Escalonar passo a passo: quantos ciclos?</a> <span class="pill p4" title="incidência 4">4</span></li><li><a href="#s1-5">1.5 Despacho, terminação e buffer de reordenamento</a> <span class="pill p2" title="incidência 2">2</span></li><li><a href="#s1-6">1.6 Janela de instruções e estações de reserva</a> <span class="pill p2" title="incidência 2">2</span></li><li><a href="#s1-7">1.7 Predição de desvios e execução especulativa</a> <span class="pill p2" title="incidência 2">2</span></li><li><a href="#s1-8">1.8 Limites do paralelismo, IPC e aliasing</a> <span class="pill p2" title="incidência 2">2</span></li></ol></li><li><a href="#vliw"><b>2. Arquiteturas VLIW</b></a> <span class="pill p3">3</span><ol><li><a href="#s2-1">2.1 A ideia e a diferença para o superescalar</a> <span class="pill p3" title="incidência 3">3</span></li><li><a href="#s2-2">2.2 Escalonamento feito pelo compilador</a> <span class="pill p3" title="incidência 3">3</span></li><li><a href="#s2-3">2.3 Desvios e predicação (if-conversion)</a> <span class="pill p3" title="incidência 3">3</span></li><li><a href="#s2-4">2.4 Escalonamento cíclico: laços</a> <span class="pill p3" title="incidência 3">3</span></li><li><a href="#s2-5">2.5 Itanium e EPIC</a> <span class="pill p2" title="incidência 2">2</span></li></ol></li><li><a href="#mc"><b>3. Microcontroladores</b></a> <span class="pill p1">1</span><ol><li><a href="#s3-1">3.1 O que é e por que existe</a> <span class="pill p1" title="incidência 1">1</span></li></ol></li><li><a href="#dsp"><b>4. DSPs e instruções SIMD</b></a> <span class="pill p4">4</span><ol><li><a href="#s4-1">4.1 O problema que explica tudo: o filtro FIR</a> <span class="pill p3" title="incidência 3">3</span></li><li><a href="#s4-2">4.2 As características de um DSP</a> <span class="pill p4" title="incidência 4">4</span></li><li><a href="#s4-3">4.3 SIMD: uma instrução, vários dados</a> <span class="pill p1" title="incidência 1">1</span></li></ol></li><li><a href="#smt"><b>5. Multithreading, SMT e multicore</b></a> <span class="pill p4">4</span><ol><li><a href="#s5-1">5.1 Threads no hardware: IMT, BMT e SMT</a> <span class="pill p3" title="incidência 3">3</span></li><li><a href="#s5-2">5.2 Multicore (CMP)</a> <span class="pill p2" title="incidência 2">2</span></li><li><a href="#s5-3">5.3 Quadro comparativo: superescalar × VLIW × SMT</a> <span class="pill p4" title="incidência 4">4</span></li></ol></li><li><a href="#gpu"><b>6. GPUs</b></a> <span class="pill p1">1</span><ol><li><a href="#s6-1">6.1 O que é uma GPU e por que é diferente</a> <span class="pill p1" title="incidência 1">1</span></li></ol></li><li><a href="#cache"><b>7. Memória cache</b></a> <span class="pill p4">4</span><ol><li><a href="#s7-1">7.1 Por que a cache existe: a hierarquia de memória</a> <span class="pill p3" title="incidência 3">3</span></li><li><a href="#s7-2">7.2 O princípio da localidade</a> <span class="pill p3" title="incidência 3">3</span></li><li><a href="#s7-3">7.3 Vocabulário</a> <span class="pill p3" title="incidência 3">3</span></li><li><a href="#s7-4">7.4 Os três tipos de mapeamento</a> <span class="pill p3" title="incidência 3">3</span></li><li><a href="#s7-5">7.5 Dividindo o endereço e calculando o tamanho da cache</a> <span class="pill p3" title="incidência 3">3</span></li><li><a href="#s7-6">7.6 Os tipos de miss (os três C)</a> <span class="pill p4" title="incidência 4">4</span></li><li><a href="#s7-7">7.7 Lendo os gráficos de miss rate</a> <span class="pill p4" title="incidência 4">4</span></li><li><a href="#s7-8">7.8 Para que servem blocos de várias palavras e caches associativas</a> <span class="pill p4" title="incidência 4">4</span></li><li><a href="#s7-9">7.9 Políticas de escrita</a> <span class="pill p2" title="incidência 2">2</span></li><li><a href="#s7-10">7.10 Substituição de blocos</a> <span class="pill p2" title="incidência 2">2</span></li><li><a href="#s7-11">7.11 Busca, níveis de cache, dados e instruções</a> <span class="pill p2" title="incidência 2">2</span></li><li><a href="#s7-12">7.12 Desempenho: tempo de acesso e CPI</a> <span class="pill p4" title="incidência 4">4</span></li><li><a href="#s7-13">7.13 Como melhorar o desempenho de um sistema com cache</a> <span class="pill p4" title="incidência 4">4</span></li></ol></li><li><a href="#mv"><b>8. Memória virtual</b></a> <span class="pill p4">4</span><ol><li><a href="#s8-1">8.1 O problema e a MMU</a> <span class="pill p3" title="incidência 3">3</span></li><li><a href="#s8-2">8.2 Segmentação</a> <span class="pill p1" title="incidência 1">1</span></li><li><a href="#s8-3">8.3 Paginação: as contas dos bits</a> <span class="pill p4" title="incidência 4">4</span></li><li><a href="#s8-4">8.4 A tabela de páginas</a> <span class="pill p4" title="incidência 4">4</span></li><li><a href="#s8-5">8.5 TLB e os passos da tradução</a> <span class="pill p4" title="incidência 4">4</span></li><li><a href="#s8-6">8.6 Combinações de TLB, tabela de páginas e cache</a> <span class="pill p4" title="incidência 4">4</span></li><li><a href="#s8-7">8.7 Tamanho da página, substituição e escrita</a> <span class="pill p2" title="incidência 2">2</span></li><li><a href="#s8-8">8.8 Memória virtual e cache juntas</a> <span class="pill p2" title="incidência 2">2</span></li><li><a href="#s8-9">8.9 Memória virtual na Intel</a> <span class="pill p1" title="incidência 1">1</span></li></ol></li><li><a href="#nota"><b>Como o professor desconta nota (e como responder)</b></a> </li><li><a href="#bar"><b>9. Barramentos</b></a> <span class="pill p1">1</span><ol><li><a href="#s9-1">9.1 Resumo</a> <span class="pill p1" title="incidência 1">1</span></li></ol></li><li><a href="#estilo"><b>Revisão por estilo de questão</b></a><ol><li><a href="#est-calc">Cálculo (Q1, Q2)</a></li><li><a href="#est-tab">Tabelas (Q4, Q5)</a></li><li><a href="#est-conc">Conceitos (Q3, Q7, Q8, Q9)</a></li><li><a href="#est-met">Método específico (Q6)</a></li></ol></li><li><a href="#glos"><b>Glossário de siglas</b></a> </li></ol></div></section>
 
 
 <!-- ============ 0 BASE ============ -->
@@ -1199,6 +1200,147 @@ MELHOR: TLB hit → endereço real → cache hit → dado</div></div><div class=
   </ul>
 <div class="grid2"><figure class="fg"><button type="button" class="zoom" aria-label="Ampliar a figura"><img src="fig/s25_17.jpg" alt="Slide: tipos de barramento" loading="lazy"></button><figcaption><b>Slide 17 da aula 25.</b> Configurações de barramento: (a) um barramento de backplane ligando processador, memória e dispositivos de E/S; (b) um barramento processador-memória, com adaptadores para barramentos de E/S separados.</figcaption><p class="figterms"><b>Na imagem:</b> <span class="tk ft" tabindex="0" data-k="barr"></span>, <span class="tk ft" tabindex="0" data-k="backplane"></span>, <span class="tk ft" tabindex="0" data-k="adapt"></span>, <span class="tk ft" tabindex="0" data-k="io"></span>.</p></figure><figure class="fg"><button type="button" class="zoom" aria-label="Ampliar a figura"><img src="fig/s25_22.jpg" alt="Slide: transação em barramento síncrono" loading="lazy"></button><figcaption><b>Slide 22.</b> Transação em barramento síncrono (diagrama de tempos com clock): o processador envia endereço e sinal de leitura; a memória captura o pedido na borda do clock e sinaliza (WAIT) que o dado ainda não está pronto; entrega o dado depois de N ciclos.</figcaption><p class="figterms"><b>Na imagem:</b> <span class="tk ft" tabindex="0" data-k="sinc"></span>, <span class="tk ft" tabindex="0" data-k="waitst"></span>, <span class="tk ft" tabindex="0" data-k="sinais"></span>, <span class="tk ft" tabindex="0" data-k="tempos"></span>, <span class="tk ft" tabindex="0" data-k="clock"></span>.</p></figure></div><div class="grid2"><figure class="fg"><button type="button" class="zoom" aria-label="Ampliar a figura"><img src="fig/s25_33.jpg" alt="Slide: arbitragem do barramento" loading="lazy"></button><figcaption><b>Slide 33.</b> Arbitragem: o dispositivo pede o barramento (REQ), só o usa depois do grant (GNT) do árbitro e, no fim, sinaliza a liberação. O árbitro decide quem usa quando há vários pedidos.</figcaption><p class="figterms"><b>Na imagem:</b> <span class="tk ft" tabindex="0" data-k="arbit"></span>, <span class="tk ft" tabindex="0" data-k="barr"></span>.</p></figure><figure class="fg"><button type="button" class="zoom" aria-label="Ampliar a figura"><img src="fig/s25_31.jpg" alt="Slide: barramento com um mestre" loading="lazy"></button><figcaption><b>Slide 31.</b> Esquema mais simples de controle de acesso: um único mestre (a CPU) monitora as requisições dos dispositivos de E/S, que avisam "tenho dado".</figcaption><p class="figterms"><b>Na imagem:</b> <span class="tk ft" tabindex="0" data-k="mestre"></span>, <span class="tk ft" tabindex="0" data-k="g-CPU"></span>, <span class="tk ft" tabindex="0" data-k="io"></span>.</p></figure></div>
  </div>
+</div></section>
+
+<!-- ============ REVISAO POR ESTILO ============ -->
+<section class="chap" id="estilo"><div class="in">
+ <h2>Revisão por estilo de questão</h2>
+ <p class="src">As 9 questões de 2019 agrupadas pelo jeito de resolver: <b>cálculo</b> (Q1, Q2), <b>tabelas</b> (Q4, Q5), <b>conceitos</b> (Q3, Q7, Q8, Q9) e <b>método específico</b> (Q6). Mnemônicos e dicas de memorização são nossos, não do professor.</p>
+
+ <h3 id="est-calc">Cálculo (Q1 e Q2)</h3>
+ <h4>Q1 · CPI com cache</h4>
+ <div class="scroll"><table class="nt"><thead><tr><th>Fórmula</th><th>Quando usar</th></tr></thead><tbody>
+  <tr><td>período = 1 ÷ frequência</td><td>Sempre primeiro: 1 GHz → 1 ns; 2 GHz → 0,5 ns</td></tr>
+  <tr><td>penalidade (ciclos) = tempo da memória ÷ período</td><td>40 ns a 1 GHz = 40 ciclos; a 2 GHz = 80 ciclos</td></tr>
+  <tr><td>CPI = CPI ideal + atraso instr. + atraso dados</td><td>A equação textual que o enunciado pede</td></tr>
+  <tr><td>atraso instr. = miss I × penalidade</td><td>Toda instrução é buscada (100%)</td></tr>
+  <tr><td>atraso dados = %load/store × miss D × penalidade</td><td>Só load/store acessam dados</td></tr>
+  <tr><td>com L2: miss L1 × (pen. L2 + miss L2 × pen. memória)</td><td>Miss L2 = 1 − hit ratio L2</td></tr>
+  <tr><td>write buffer: %stores × %que paga × penalidade</td><td>Write-through: store sem buffer paga sempre</td></tr>
+  <tr><td>tempo/instrução = CPI × período</td><td>Para comparar clocks diferentes</td></tr>
+  <tr><td>Tce = Tc + (1 − h) × Tm</td><td>Tempo efetivo de acesso</td></tr>
+ </tbody></table></div>
+ <div class="ex"><b>Cálculo de exemplo (Q1 de 2019).</b> 1 GHz, 25% load/store, miss 10% (I) e 15% (D), memória 40 ns, CPI ideal 1,1.<br>
+ (a) 40 ns ÷ 1 ns = 40 ciclos → CPI = 1,1 + 0,10×40 + 0,25×0,15×40 = 1,1 + 4 + 1,5 = <b>6,6</b><br>
+ (b) 2 GHz → 80 ciclos → CPI = 1,1 + 8 + 3 = <b>12,1</b> (o CPI <b>sobe</b>; tempo/instr. 6,6 ns → 6,05 ns)<br>
+ (c) L2 a 5 ciclos, hit 99% (I) e 95% (D): 0,10×(5 + 0,01×40) + 0,25×0,15×(5 + 0,05×40) = 0,54 + 0,2625 → CPI = <b>1,9025</b><br>
+ (d) write buffer, 5% das escritas pagam (hipótese nossa: 30% dos load/store são stores): 1,1 + 4 + 0,25×(0,30×0,05×40 + 0,70×0,15×40) = <b>6,3</b><br>
+ Detalhes em <a href="#s7-12">7.12</a>.</div>
+
+ <h4>Q2 · Bits da memória virtual</h4>
+ <div class="scroll"><table class="nt"><thead><tr><th>Fórmula</th><th>Significado</th></tr></thead><tbody>
+  <tr><td>offset = log₂(tamanho da página)</td><td>Bits da "linha" dentro da página</td></tr>
+  <tr><td>página virtual = bits do end. virtual − offset</td><td>Número da página</td></tr>
+  <tr><td>página real (moldura) = bits do end. real − offset</td><td>Número da moldura</td></tr>
+  <tr><td>entradas da tabela = 2<sup>página virtual</sup></td><td>Uma entrada por página <b>virtual</b></td></tr>
+  <tr><td>nº de molduras = 2<sup>página real</sup></td><td>Quantas páginas cabem na RAM</td></tr>
+  <tr><td>acessos sem TLB = 2 (tabela + dado)</td><td>Com TLB hit: 1</td></tr>
+ </tbody></table></div>
+ <div class="ex"><b>Cálculo de exemplo (Q2 de 2019).</b> Virtual 32 bits, real 16 bits, página de 4K palavras.<br>
+ Por palavra: offset = log₂(4096) = <b>12</b>; página virtual = 32 − 12 = <b>20</b>; moldura = 16 − 12 = <b>4</b> (16 molduras); tabela com <b>2²⁰</b> entradas.<br>
+ Por byte (palavra de 4 bytes): página = 16 KB → offset <b>14</b>; virtual 18; moldura 2; tabela 2¹⁸.<br>
+ Escreva a hipótese da unidade antes da conta (o "12?" de 2019). Detalhes em <a href="#s8-3">8.3</a>.</div>
+ <div class="warn"><b>Potências para ter na ponta da língua.</b> 2¹⁰ = 1K, 2²⁰ = 1M, 2³⁰ = 1G; 4K = 2¹², 16K = 2¹⁴, 64K = 2¹⁶. 1 byte = 8 bits = 2³ bits.</div>
+
+ <h3 id="est-tab">Tabelas (Q4 e Q5)</h3>
+ <h4>Q4 · TLB × tabela de páginas × cache</h4>
+ <div class="scroll"><table class="nt"><thead><tr><th>TLB</th><th>Tabela</th><th>Cache</th><th>Pode?</th><th>O que acontece</th></tr></thead><tbody>
+  <tr><td>hit</td><td>hit</td><td>miss</td><td>Sim</td><td>Tradução pela TLB; dado vem da memória</td></tr>
+  <tr><td>miss</td><td>hit</td><td>miss</td><td>Sim</td><td>Tradução pela tabela; dado da memória: 2 acessos</td></tr>
+  <tr><td>hit</td><td>miss</td><td>hit</td><td>Não</td><td>Está na TLB ⇒ está na tabela</td></tr>
+  <tr><td>miss</td><td>miss</td><td>hit</td><td>Não</td><td>Page fault: a página está no disco, nada dela na cache</td></tr>
+  <tr><td>miss</td><td>hit</td><td>hit</td><td>Sim</td><td>TLB só guarda algumas páginas; dado na cache</td></tr>
+  <tr><td>hit</td><td>hit</td><td>hit</td><td>Sim</td><td>Caso ideal</td></tr>
+  <tr><td>miss</td><td>miss</td><td>miss</td><td>Sim</td><td>Page fault: o caso mais lento</td></tr>
+ </tbody></table></div>
+ <div class="tip"><b>Mnemônico: "a boneca de dentro só existe se a de fora existir".</b> TLB e cache estão <b>dentro</b> da memória principal, que está dentro do disco. Hit numa camada interna obriga hit em todas as externas. Por isso <b>tabela MISS + qualquer outro HIT = impossível</b>. Detalhes em <a href="#s8-6">8.6</a>.</div>
+
+ <h4>Q5 · Superescalar × VLIW × SMT</h4>
+ <div class="scroll"><table class="nt"><thead><tr><th></th><th>Superescalar</th><th>VLIW</th><th>SMT</th></tr></thead><tbody>
+  <tr><td>ILP</td><td>Alto (dinâmico)</td><td>Alto (estático)</td><td>Alto: ILP de cada thread + TLP</td></tr>
+  <tr><td>Complexidade do controle</td><td><b>Alta</b> (janela, ROB, renomeação)</td><td><b>Baixa</b></td><td><b>Alta</b> (superescalar + threads)</td></tr>
+  <tr><td>Compatibilidade de SW</td><td>Alta</td><td>Baixa (binário preso ao nº de UFs)</td><td>Alta</td></tr>
+  <tr><td>Processador × compilador</td><td>Hardware escalona</td><td>Compilador escalona</td><td>Hardware escalona, dentro e entre threads</td></tr>
+ </tbody></table></div>
+ <div class="tip"><b>Mnemônico: "quem escala, sofre".</b> Quem faz o escalonamento carrega a complexidade. Hardware escalona (superescalar e SMT) ⇒ controle complexo e software compatível. Compilador escalona (VLIW) ⇒ controle simples e binário amarrado à máquina. Os quatro critérios na ordem do enunciado: <b>"I-C-C-R"</b> (ILP, Complexidade, Compatibilidade, Relação com compilador). Preencha as 12 células. Detalhes em <a href="#s5-3">5.3</a>.</div>
+
+ <h3 id="est-conc">Conceitos (Q3, Q7, Q8 e Q9)</h3>
+ <h4>Q3 · Características de DSP (cite 4 e explique o impacto)</h4>
+ <div class="scroll"><table class="nt"><thead><tr><th>Conceito</th><th>Impacto no desempenho</th><th>Dica para decorar</th></tr></thead><tbody>
+  <tr><td>MAC em 1 ciclo</td><td>Multiplica e acumula cada tap do FIR num ciclo</td><td>O FIR é uma soma de produtos: o hardware nasceu para ela</td></tr>
+  <tr><td>Vários acessos à memória por ciclo (Harvard modificada)</td><td>Busca instrução, coeficiente e amostra juntos</td><td>"Três bocas": instrução, coeficiente, amostra</td></tr>
+  <tr><td>Laço sem custo (zero-overhead loop)</td><td>Contador e desvio em hardware: sem instruções de controle no laço</td><td>"LC conta sozinho": LC, SA, LA</td></tr>
+  <tr><td>Endereçamento especializado (circular, bit-reverso)</td><td>Buffer circular sem testes; FFT sem reordenar</td><td>Círculo = janela do FIR; bit-reverso = FFT</td></tr>
+  <tr><td>Ponto fixo com saturação e bits de guarda</td><td>Hardware simples e barato; sem overflow no acumulador</td><td>Guarda = folga do acumulador</td></tr>
+  <tr><td>Periféricos e DMA</td><td>Dados entram e saem sem ocupar a CPU</td><td>DMA = "entregador" de amostras</td></tr>
+  <tr><td>Paralelismo VLIW / SIMD, clock baixo</td><td>Muito trabalho por ciclo com pouca energia</td><td>Fazer mais por ciclo, não mais ciclos</td></tr>
+ </tbody></table></div>
+ <div class="tip"><b>Mnemônico nosso: "MALEP"</b> (MAC, Acessos múltiplos, Laço sem custo, Endereçamento, Ponto fixo). Escreva sempre "característica → impacto": o enunciado diz que característica sem explicação não conta. Detalhes em <a href="#s4-2">4.2</a>.</div>
+
+ <h4>Q7 · Miss rate × associatividade (gráfico)</h4>
+ <ul>
+  <li><b>Associatividade reduz os misses de conflito.</b> Dica: mais vagas por conjunto, menos briga por lugar.</li>
+  <li><b>Cache pequena (2 KB) ganha muito</b> com a associatividade: os conflitos pesam muito. Dica: a curva de cima é a que cai.</li>
+  <li><b>Cache grande (32 KB) quase não ganha</b>: a curva é plana, porque sobram só os misses compulsórios e alguns de capacidade.</li>
+  <li><b>Os três C:</b> compulsório (primeira vez), capacidade (não cabe), conflito (mesmo conjunto). Dica: "Começo, Cheio, Colisão".</li>
+  <li><b>Custo:</b> mais comparadores e tempo de acesso maior. Dica: associatividade compra miss rate com tempo de hit.</li>
+ </ul>
+ <p>Detalhes em <a href="#s7-6">7.6 e 7.7</a>.</p>
+
+ <h4>Q8 · Blocos de várias palavras e caches associativas</h4>
+ <ul>
+  <li><b>Bloco com várias palavras → localidade espacial</b>: traz as vizinhas junto. Dica: "<b>E</b>spacial = <b>E</b>mbrulho" (vem o pacote inteiro).</li>
+  <li><b>Bloco grande demais:</b> menos blocos na cache e penalidade maior. Dica: a curva miss × bloco tem formato de U.</li>
+  <li><b>Cache associativa → menos misses de conflito</b>: o bloco pode ir para várias vagas. Dica: estacionamento com vaga livre em qualquer lugar.</li>
+  <li><b>Custo da associativa:</b> mais comparadores, hit mais lento e precisa de política de substituição (LRU).</li>
+ </ul>
+ <p>Detalhes em <a href="#s7-8">7.8</a>.</p>
+
+ <h4>Q9 · Melhorar o desempenho (memória a 80 ciclos, L1 que não cresce)</h4>
+ <ul>
+  <li><b>Associatividade na L1</b> → menos conflitos (o "certo!" de 2019).</li>
+  <li><b>Cache L2 (e L3)</b> → o miss da L1 paga poucos ciclos, não 80.</li>
+  <li><b>Blocos maiores / pré-busca</b> → aproveita localidade espacial.</li>
+  <li><b>Write buffer</b> → stores não esperam a memória.</li>
+  <li><b>Victim cache</b> → guarda os blocos expulsos por conflito.</li>
+  <li><b>Caches separadas para instruções e dados</b> → dois acessos por ciclo.</li>
+  <li><b>Esconder a latência</b> com execução fora de ordem ou multithreading.</li>
+ </ul>
+ <div class="tip"><b>Dica para decorar:</b> ataque cada termo de <b>tempo médio = hit + miss rate × penalidade</b>. Reduzir o <b>miss rate</b>: associatividade, blocos, pré-busca, victim cache. Reduzir a <b>penalidade</b>: L2, write buffer. <b>Esconder</b> o que sobra: fora de ordem, SMT. Dê a razão de cada solução. Detalhes em <a href="#s7-13">7.13</a>.</div>
+
+ <h3 id="est-met">Método específico (Q6): escalonamento superescalar</h3>
+ <h4>Passo a passo</h4>
+ <ol>
+  <li><b>Numere as instruções</b> e marque, para cada uma, o registrador que escreve (destino) e os que lê.</li>
+  <li><b>Liste todas as dependências</b>, varrendo registrador por registrador:
+   <ul><li>RAW (verdadeira): lê o que outra escreveu antes;</li>
+   <li>WAR (falsa): escreve o que outra lê antes;</li>
+   <li>WAW (falsa): escreve o que outra escreveu antes.</li></ul></li>
+  <li><b>Com renomeação:</b> risque WAR e WAW e dê um nome novo ao registrador reescrito (r4 → r4a), em todas as instruções que leem esse novo valor.</li>
+  <li><b>Monte o quadro ciclo × unidade.</b> Em cada ciclo, coloque as instruções cujas RAW já terminaram, até lotar as UFs.</li>
+  <li><b>Latência L:</b> se começa no ciclo c, o resultado só pode ser usado a partir de c + L.</li>
+  <li><b>Total</b> = ciclo em que termina a última instrução.</li>
+  <li><b>Confira</b> cada instrução contra suas RAW.</li>
+ </ol>
+ <div class="ex"><b>Exemplo (Q6 de 2019: 4 UFs, latência 1, fora de ordem, com renomeação).</b><br>
+ <span class="mono">1 ADD r4,r2,r3 · 2 SUB r5,r4,r5 · 3 LW r4,(r7) · 4 SUB r3,r4,r5 · 5 MUL r7,r4,r4 · 6 SW (r6),r7 · 7 SW (r1),r2</span><br>
+ RAW: 1→2 (r4), 2→4 (r5), 3→4 (r4), 3→5 (r4), 5→6 (r7). Falsas: WAW 1→3, WAR 2→3, WAR 1→4, WAR 3→5.<br>
+ Renomeação: o r4 de 3, 4 e 5 vira r4a.
+ <div class="scroll"><table class="nt"><thead><tr><th>Ciclo</th><th>UF1</th><th>UF2</th><th>UF3</th><th>UF4</th></tr></thead><tbody>
+  <tr><td>1</td><td>1</td><td>3</td><td>7</td><td>—</td></tr>
+  <tr><td>2</td><td>2</td><td>5</td><td>—</td><td>—</td></tr>
+  <tr><td>3</td><td>4</td><td>6</td><td>—</td><td>—</td></tr>
+ </tbody></table></div>
+ <b>3 ciclos.</b></div>
+ <div class="warn"><b>Cuidados na resolução.</b>
+ <ul>
+  <li><b>Desenhe o quadro e indique os renomeados</b>: o enunciado pede, e o ✓ de 2019 foi no "R4 → R4a".</li>
+  <li><b>A instrução 4 só sai no ciclo 3</b>: depende de 2 (r5) e de 3 (r4a). Uma solução de aluno a põe no ciclo 2, o que viola a RAW.</li>
+  <li><b>Instruções independentes entram no ciclo 1</b>, como a 7.</li>
+  <li><b>Leia o enunciado</b>: "não resolve dependências falsas" transforma WAR/WAW em espera. Latências diferentes (soma 2, mult 3, load 4) e UF de tipo fixo mudam o quadro.</li>
+  <li><b>A lista de dependências vale nota sozinha</b>: em 2021 faltaram 2 de 11 pares e a questão valeu a metade.</li>
+ </ul>
+ Detalhes em <a href="#s1-2">1.2 a 1.4</a>.</div>
 </div></section>
 
 <!-- ============ GLOSSARIO ============ -->
