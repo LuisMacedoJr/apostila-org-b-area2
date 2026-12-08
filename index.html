@@ -1310,6 +1310,10 @@ MELHOR: TLB hit → endereço real → cache hit → dado</div></div><div class=
   <tr><td><b>LRU</b></td><td>—</td><td>↓ leve</td><td><b>↓</b> escolhe a vítima; sem efeito no mapeamento direto</td><td>—</td><td><b>✔</b> é o que ele explora</td><td>↑ leve (controle)</td><td>—</td></tr>
   <tr><td><b>Prefetch</b></td><td><b>↓</b> traz antes do primeiro uso</td><td>↓ ou ↑ (poluição)</td><td>↑ poluição expulsa blocos úteis</td><td><b>✔</b> busca o bloco seguinte</td><td><b>✘</b> se poluir</td><td>—</td><td>↓ se acertar; ocupa banda</td></tr>
   <tr><td><b>L2/L3</b></td><td>— na L1</td><td>— na L1</td><td>— na L1</td><td>✔ indireto</td><td><b>✔</b> o bloco expulso da L1 ainda está perto</td><td>—</td><td><b>↓↓</b> alvo principal</td></tr>
+  <tr><td><b>Victim cache</b></td><td>—</td><td>↓ leve</td><td><b>↓↓</b> alvo principal: segunda chance ao bloco expulso</td><td>—</td><td><b>✔</b> o bloco recém-expulso costuma voltar</td><td>— (só consultada no miss)</td><td><b>↓</b> achar na victim custa ~1 ciclo, não a memória</td></tr>
+  <tr><td><b>Write buffer</b></td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td><b>↓↓</b> alvo principal: o store não espera a memória (até o buffer encher)</td></tr>
+  <tr><td><b>Palavra crítica primeiro</b></td><td>—</td><td>—</td><td>—</td><td>— (torna blocos grandes mais baratos)</td><td>—</td><td>—</td><td><b>↓↓</b> alvo principal: a CPU recomeça com a palavra pedida</td></tr>
+  <tr><td><b>Fora de ordem</b></td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td><b>escondida</b>: não diminui, mas outras instruções executam durante a espera</td></tr>
  </tbody></table></div>
  <div class="tip"><b>Pontos que a tabela não mostra sozinha.</b>
  <ul>
@@ -1320,6 +1324,7 @@ MELHOR: TLB hit → endereço real → cache hit → dado</div></div><div class=
   <li><b>Economia de tags (Q8):</b> uma tag para várias palavras gasta menos bits de controle por palavra.</li>
   <li><b>Associatividade exige substituição (Q8):</b> com várias vagas é preciso escolher quem sai (LRU ou aleatório). No mapeamento direto não há escolha.</li>
   <li><b>Campos do endereço:</b> bloco maior acrescenta o campo palavra; associatividade encurta o índice (e o elimina na totalmente associativa).</li>
+  <li><b>Write buffer, palavra crítica e fora de ordem não mudam nenhum miss:</b> os três só mexem no custo do miss. Os dois primeiros reduzem a penalidade; o fora de ordem a esconde (sobrepõe a espera com trabalho útil).</li>
   <li><b>L2/L3 não muda os misses da L1:</b> na fórmula Tmédio = Thit + miss rate × penalidade, ela ataca a penalidade.</li>
  </ul></div>
 
