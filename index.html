@@ -1358,6 +1358,18 @@ MELHOR: TLB hit → endereço real → cache hit → dado</div></div><div class=
   <tr><td><b>Palavra crítica primeiro</b></td><td>A memória manda primeiro a palavra pedida e a CPU recomeça sem esperar o bloco inteiro</td><td>penalidade</td><td>Controle mais complexo</td></tr>
   <tr><td><b>Fora de ordem / SMT</b></td><td>Outras instruções ou threads executam enquanto o miss é atendido</td><td>esconde a espera</td><td>Hardware complexo</td></tr>
  </tbody></table></div>
+ <div class="tip"><b>Mnemônico nosso (na ordem do maior para o menor efeito típico):</b>
+ <div class="scroll"><table class="nt"><thead><tr><th>Termo</th><th>Sigla</th><th>Letras</th></tr></thead><tbody>
+  <tr><td><b>Miss rate</b></td><td><b>CAB-PVL</b></td><td><b>C</b>ache maior, <b>A</b>ssociatividade, <b>B</b>loco maior · <b>P</b>refetch, <b>V</b>ictim cache, <b>L</b>RU</td></tr>
+  <tr><td><b>Penalidade</b></td><td><b>LBVP</b></td><td><b>L</b>2/L3, <b>B</b>uffer de escrita, <b>V</b>ictim cache, <b>P</b>alavra crítica primeiro</td></tr>
+  <tr><td><b>Esconder a espera</b></td><td><b>SF</b> ("Sem Fila")</td><td><b>S</b>MT, <b>F</b>ora de ordem</td></tr>
+  <tr><td><b>Thit</b></td><td><b>PD</b> ("Pequena e Direta")</td><td>L1 <b>P</b>equena, mapeamento <b>D</b>ireto</td></tr>
+ </tbody></table></div>
+ <ul>
+  <li>O <b>V</b> aparece duas vezes: a victim cache reduz a miss rate <b>e</b> a penalidade.</li>
+  <li>Na Q9 o <b>C</b> está proibido (a L1 não cresce): comece em "<b>A</b>B-PVL" e siga com "LBVP".</li>
+  <li>A ordem dentro de cada sigla é nossa, não dos slides.</li>
+ </ul></div>
  <div class="tip"><b>Dica para decorar:</b> escreva a fórmula <b>Tmédio = Thit + miss rate × penalidade</b> no topo da resposta e organize as soluções em três grupos: reduzir miss rate, reduzir penalidade e esconder a espera. Em cada uma, diga <b>como funciona</b> e <b>por que ajuda</b>, como na resposta que levou "certo!" em 2019. Detalhes em <a href="#s7-13">7.13</a>.</div>
 
  <h3 id="est-met">Método específico (Q6): escalonamento superescalar</h3>
